@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+     <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>TODO LIST </h1>
+      
+      <form id="entryform">
+        <input type="text" id="title" placeholder="Enter the todo  title" required />
+        <input
+          type="text"
+          id="description"
+          placeholder="Enter the todo description"
+        />
+        <input type="submit" value="Add Todo" id="submitBtn" />
+      </form>
+
+      <div class="stats">
+        <div class="stat-item">
+          <div class="stat-number" id="totalCount">0</div>
+          <div class="stat-label">Total</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="activeCount">0</div>
+          <div class="stat-label">Active</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="completedCount">0</div>
+          <div class="stat-label">Completed</div>
+        </div>
+      </div>
+
+      <div id="todostask"></div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
